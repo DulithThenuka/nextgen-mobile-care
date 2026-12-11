@@ -209,7 +209,7 @@ textarea.form-control {
                 </div>
                 <div class="info-item">
                     <strong>Professional Customer Support</strong>
-                    <span>Your request is saved and can be managed neatly from the admin panel.</span>
+                    <span>Clear updates and reliable communication from drop-off to pickup.</span>
                 </div>
             </div>
         </div>

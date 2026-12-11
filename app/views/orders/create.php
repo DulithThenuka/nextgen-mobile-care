@@ -344,8 +344,7 @@ $productCategory = ($product && isset($product->category)) ? $product->category 
             <span class="order-badge">Simple Ordering. Premium Product Care.</span>
             <h1>Request Product Order</h1>
             <p>
-                Submit your request for this product using a clean and professional order form.
-                Stock rules and quantity validation already protect the ordering flow in your system.
+                Submit your order request below and our team will confirm availability and delivery details with you.
             </p>
         </div>
 
@@ -370,7 +369,7 @@ $productCategory = ($product && isset($product->category)) ? $product->category 
                 </div>
 
                 <h2 class="product-title"><?php echo htmlspecialchars($productName); ?></h2>
-                <div class="product-price">Rs. <?php echo number_format($productPrice, 2); ?></div>
+                <div class="product-price">LKR <?php echo number_format($productPrice, 2); ?></div>
 
                 <div class="product-meta-grid">
                     <div class="meta-box">
@@ -385,8 +384,7 @@ $productCategory = ($product && isset($product->category)) ? $product->category 
                 </div>
 
                 <div class="product-note">
-                    Your project already prevents ordering more than available stock and prevents ordering when stock is 0.
-                    This page keeps that same system and only upgrades the UI. :contentReference[oaicite:3]{index=3}
+                    Available stock is verified automatically when you submit an order request.
                 </div>
             </div>
 
@@ -451,11 +449,6 @@ $productCategory = ($product && isset($product->category)) ? $product->category 
                             <a href="<?php echo URLROOT; ?>/products/show/<?php echo $product->id; ?>" class="secondary-btn">View Product</a>
                         <?php endif; ?>
                     </div>
-
-                    <p class="small-help">
-                        Keep these field names exactly the same as your current order request system:
-                        <strong>name</strong>, <strong>phone</strong>, <strong>address</strong>, <strong>quantity</strong>. :contentReference[oaicite:4]{index=4}
-                    </p>
                 </form>
             </div>
         </div>

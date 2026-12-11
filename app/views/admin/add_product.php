@@ -237,12 +237,12 @@ input[type="file"].form-control {
 
                     <div class="info-item">
                         <h3>Stock Control</h3>
-                        <p>Set stock correctly so the product and ordering system work properly across the site.</p>
+                        <p>Keep stock counts accurate so customers only order available quantities.</p>
                     </div>
 
                     <div class="info-item">
                         <h3>Professional Presentation</h3>
-                        <p>Use a good image and a strong description to make products look better in the customer store.</p>
+                        <p>Use a clear product photo and concise description for the storefront.</p>
                     </div>
                 </div>
             </div>
@@ -275,10 +275,17 @@ input[type="file"].form-control {
                                 type="text"
                                 name="category"
                                 id="category"
+                                list="category-options"
                                 class="form-control"
                                 placeholder="Enter category"
                                 value="<?php echo htmlspecialchars($data['category'] ?? ''); ?>"
                             >
+                            <datalist id="category-options">
+                                <option value="Phones">
+                                <option value="Accessories">
+                                <option value="Tablets">
+                                <option value="Smart Watches">
+                            </datalist>
                             <div class="text-error"><?php echo htmlspecialchars($data['category_err'] ?? ''); ?></div>
                         </div>
 
@@ -337,12 +344,6 @@ input[type="file"].form-control {
                         <button type="submit" class="submit-btn">Save Product</button>
                         <a href="<?php echo URLROOT; ?>/admin/products" class="back-btn">Back to Products</a>
                     </div>
-
-                    <p class="helper-note">
-                        Keep the field names aligned with your existing admin controller logic:
-                        <strong>name</strong>, <strong>category</strong>, <strong>price</strong>,
-                        <strong>stock</strong>, <strong>description</strong>, and <strong>image</strong>.
-                    </p>
                 </form>
             </div>
 

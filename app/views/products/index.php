@@ -338,8 +338,7 @@ $sort = isset($data['sort']) ? $data['sort'] : '';
             <span class="products-badge">Premium Accessories & Device Solutions</span>
             <h1>Explore Our Products</h1>
             <p>
-                Browse premium mobile accessories, compare categories, and find the right products
-                for your device with a cleaner and more modern shopping experience.
+                Browse premium mobile accessories, filter by category, and find the right products for your device.
             </p>
         </div>
 
@@ -435,7 +434,7 @@ $sort = isset($data['sort']) ? $data['sort'] : '';
                             <p class="product-desc"><?php echo htmlspecialchars($description); ?></p>
 
                             <div class="product-meta">
-                                <div class="product-price">Rs. <?php echo number_format($product->price, 2); ?></div>
+                                <div class="product-price">LKR <?php echo number_format($product->price, 2); ?></div>
                                 <div class="product-stock-text">Stock: <?php echo (int)$product->stock; ?></div>
                             </div>
 

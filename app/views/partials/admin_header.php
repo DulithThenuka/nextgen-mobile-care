@@ -249,7 +249,7 @@ if (session_status() === PHP_SESSION_NONE) {
         <div class="admin-topbar">
             <div class="admin-topbar-left">
                 <h1><?php echo isset($data['title']) ? htmlspecialchars($data['title']) : 'Admin Panel'; ?></h1>
-                <p>Simple, clean control panel for your repair and product management.</p>
+                <p>Manage repairs, products, order requests, and customer messages.</p>
             </div>
 
             <div class="admin-user-badge">

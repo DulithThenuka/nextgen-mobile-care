@@ -263,8 +263,8 @@ $message_err = isset($data['message_err']) ? $data['message_err'] : '';
             <div class="contact-info-card">
                 <h2 class="info-title">Let’s talk</h2>
                 <p class="info-text">
-                    Use this page to contact NextGen Mobile Care about repairs, products, order requests,
-                    or general support. Your message will be saved in the system so admins can review it.
+                    Have a question about repairs, products, or order requests? Send us a message and our support team
+                    will get back to you promptly.
                 </p>
 
                 <div class="info-points">
@@ -280,13 +280,12 @@ $message_err = isset($data['message_err']) ? $data['message_err'] : '';
 
                     <div class="info-point">
                         <h4>Quick Communication</h4>
-                        <p>Your message is stored in the admin system, making customer follow-up easier.</p>
+                        <p>Every inquiry is logged directly with our team for fast follow-up.</p>
                     </div>
                 </div>
 
                 <div class="contact-note">
-                    This contact form should save messages to the <strong>contact_messages</strong> table
-                    using the fields <strong>name</strong>, <strong>email</strong>, <strong>subject</strong>, and <strong>message</strong>.
+                    We typically respond to all customer inquiries within one business day.
                 </div>
             </div>
 
@@ -331,13 +330,8 @@ $message_err = isset($data['message_err']) ? $data['message_err'] : '';
                     <div class="contact-actions">
                         <button type="submit" class="submit-btn">Send Message</button>
                         <a href="<?php echo URLROOT; ?>" class="secondary-btn">Back to Home</a>
-                        <a href="<?php echo URLROOT; ?>/bookings" class="secondary-btn">Book Repair</a>
+                        <a href="<?php echo URLROOT; ?>/bookings/create" class="secondary-btn">Book Repair</a>
                     </div>
-
-                    <p class="small-help">
-                        Keep these field names exactly the same as your current system:
-                        <strong>name</strong>, <strong>email</strong>, <strong>subject</strong>, <strong>message</strong>.
-                    </p>
                 </form>
             </div>
         </div>

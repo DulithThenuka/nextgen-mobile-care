@@ -25,7 +25,7 @@
             <span class="success-badge">Message delivered</span>
             <h1>Your message was sent successfully.</h1>
             <p>
-                The message is now stored in the admin panel, so it is much easier to manage customer communication.
+                Thank you for reaching out. Our team has received your message and will get back to you shortly.
             </p>
             <div class="success-actions">
                 <a href="<?php echo URLROOT; ?>" class="success-btn">Back to Home</a>

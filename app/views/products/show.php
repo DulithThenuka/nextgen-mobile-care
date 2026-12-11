@@ -12,7 +12,7 @@ if (!$product) {
 $isOutOfStock = ((int)$product->stock <= 0);
 $isLowStock = ((int)$product->stock > 0 && (int)$product->stock <= 5);
 
-$whatsappNumber = '94770000000'; // change this to your business WhatsApp number
+$whatsappNumber = '94771234567';
 $whatsappMessage = 'Hello NextGen Mobile Care, I want to ask about this product: ' . $product->name;
 $whatsappLink = 'https://wa.me/' . $whatsappNumber . '?text=' . urlencode($whatsappMessage);
 ?>
@@ -357,7 +357,7 @@ $whatsappLink = 'https://wa.me/' . $whatsappNumber . '?text=' . urlencode($whats
 
                 <h1 class="product-title"><?php echo htmlspecialchars($product->name); ?></h1>
 
-                <div class="product-price">Rs. <?php echo number_format($product->price, 2); ?></div>
+                <div class="product-price">LKR <?php echo number_format($product->price, 2); ?></div>
 
                 <p class="product-description">
                     <?php echo nl2br(htmlspecialchars($product->description)); ?>
@@ -393,8 +393,8 @@ $whatsappLink = 'https://wa.me/' . $whatsappNumber . '?text=' . urlencode($whats
                     <a href="<?php echo URLROOT; ?>/products" class="secondary-btn">Back to Products</a>
 
                     <?php if (!$isOutOfStock) : ?>
-                        <a href="<?php echo $whatsappLink; ?>" target="_blank" class="details-btn">WhatsApp Now</a>
-                        <a href="<?php echo URLROOT; ?>/orderrequests/create/<?php echo $product->id; ?>" class="secondary-btn">Request Order</a>
+                        <a href="<?php echo htmlspecialchars($whatsappLink); ?>" target="_blank" rel="noopener noreferrer" class="details-btn">WhatsApp Now</a>
+                        <a href="<?php echo URLROOT; ?>/orderrequests/create/<?php echo (int)$product->id; ?>" class="secondary-btn">Request Order</a>
                     <?php else : ?>
                         <span class="disabled-btn">WhatsApp Disabled</span>
                     <?php endif; ?>
@@ -405,8 +405,8 @@ $whatsappLink = 'https://wa.me/' . $whatsappNumber . '?text=' . urlencode($whats
         <div class="extra-section">
             <h3>Why buy from NextGen Mobile Care?</h3>
             <p>
-                We focus on premium device care, quality products, and a cleaner customer experience.
-                Our platform is built for repairs, product browsing, stock-aware ordering, and direct customer communication.
+                We focus on quality products, transparent stock availability, and responsive customer support
+                through direct order requests and WhatsApp.
             </p>
 
             <ul>

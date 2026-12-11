@@ -65,7 +65,7 @@
 <div class="dashboard-hero">
     <div class="dashboard-hero-text">
         <h2>Welcome to your admin dashboard</h2>
-        <p>Manage products, track bookings, review orders, and monitor customer activity from one clean place. This layout keeps the panel professional, balanced, and easy to read.</p>
+        <p>Manage products, track repair bookings, review order requests, and monitor customer activity from one place.</p>
     </div>
     <div class="quick-links">
         <a href="<?php echo URLROOT; ?>/admin/add_product" class="btn-primary">Add Product</a>

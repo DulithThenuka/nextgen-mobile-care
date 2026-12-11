@@ -545,12 +545,13 @@
             <div class="products-grid">
                 <?php if (!empty($data['products'])) : ?>
                     <?php foreach (array_slice($data['products'], 0, 4) as $product) : ?>
-                        <div class="card-box product-card">
-                            <img src="<?php echo !empty($product->image) ? URLROOT . '/uploads/' . $product->image : 'https://via.placeholder.com/400x300?text=Product'; ?>" alt="Product Image">
+                        <?php $productImage = !empty($product->image) ? $product->image : 'default.png'; ?>
+                        <a href="<?php echo URLROOT; ?>/products/show/<?php echo (int)$product->id; ?>" class="card-box product-card" style="display:block;text-decoration:none;color:inherit;">
+                            <img src="<?php echo URLROOT; ?>/uploads/<?php echo htmlspecialchars($productImage); ?>" alt="<?php echo htmlspecialchars($product->name); ?>">
                             <h4><?php echo htmlspecialchars($product->name); ?></h4>
                             <p><?php echo htmlspecialchars($product->description); ?></p>
                             <div class="product-price">LKR <?php echo number_format($product->price, 2); ?></div>
-                        </div>
+                        </a>
                     <?php endforeach; ?>
                 <?php else : ?>
                     <div class="card-box">

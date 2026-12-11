@@ -32,8 +32,8 @@
     <div class="login-wrap">
         <div class="login-side">
             <span class="badge">Admin area</span>
-            <h1>Simple admin panel with a clean matching design.</h1>
-            <p>This login page matches the dashboard styling, so your project feels complete and consistent without becoming too complicated.</p>
+            <h1>NextGen Mobile Care Control Center</h1>
+            <p>Sign in to manage store inventory, repair bookings, customer orders, and support messages.</p>
             <div class="feature-list">
                 <div class="feature-item">Manage products and stock</div>
                 <div class="feature-item">Track bookings and customer orders</div>

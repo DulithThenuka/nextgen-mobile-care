@@ -63,10 +63,10 @@
 <section class="success-page">
     <div class="container">
         <div class="success-card">
-            <span class="success-badge">Booking saved successfully</span>
+            <span class="success-badge">Booking confirmed</span>
             <h1>Your repair request has been submitted.</h1>
             <p>
-                Our team can now review your request in the admin panel and get back to you with the next steps.
+                Thank you for choosing NextGen Mobile Care. Our technicians will review your repair request and contact you with the next steps.
             </p>
             <div class="success-actions">
                 <a href="<?php echo URLROOT; ?>" class="success-btn">Back to Home</a>
