@@ -82,13 +82,6 @@ class Booking
         return $this->db->execute();
     }
 
-    public function getBookingCount()
-    {
-        $this->db->query('SELECT COUNT(*) as total FROM bookings');
-        $row = $this->db->single();
-        return $row ? $row->total : 0;
-    }
-
     public function getTotalBookings()
     {
         $this->db->query('SELECT COUNT(*) as total FROM bookings');

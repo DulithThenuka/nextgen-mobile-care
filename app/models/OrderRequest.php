@@ -9,21 +9,6 @@ class OrderRequest
         $this->db = new Database();
     }
 
-    public function addOrderRequest($productId, $productName, $customerName, $phone, $address, $quantity)
-    {
-        $this->db->query("INSERT INTO order_requests (product_id, product_name, customer_name, phone, address, quantity, status) 
-                          VALUES (:product_id, :product_name, :customer_name, :phone, :address, :quantity, :status)");
-        $this->db->bind(':product_id', $productId);
-        $this->db->bind(':product_name', $productName);
-        $this->db->bind(':customer_name', $customerName);
-        $this->db->bind(':phone', $phone);
-        $this->db->bind(':address', $address);
-        $this->db->bind(':quantity', $quantity);
-        $this->db->bind(':status', 'Pending');
-
-        return $this->db->execute();
-    }
-
     public function createOrderRequest($data)
     {
         $this->db->query('INSERT INTO order_requests (product_id, product_name, customer_name, phone, address, quantity, status) 
@@ -126,12 +111,6 @@ class OrderRequest
         $this->db->query("SELECT COUNT(*) as total FROM order_requests");
         $row = $this->db->single();
         return $row ? $row->total : 0;
-    }
-
-    public function getOrdersByStatus()
-    {
-        $this->db->query("SELECT status, COUNT(*) as total FROM order_requests GROUP BY status");
-        return $this->db->resultSet();
     }
 
     public function getOrderStatusCounts()

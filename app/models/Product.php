@@ -9,12 +9,6 @@ class Product
         $this->db = new Database();
     }
 
-    public function getAllProducts()
-    {
-        $this->db->query("SELECT * FROM products ORDER BY id DESC");
-        return $this->db->resultSet();
-    }
-
     public function getProducts()
     {
         $this->db->query("SELECT * FROM products ORDER BY id DESC");
