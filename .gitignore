@@ -1,0 +1,5 @@
+.env
+config/config.local.php
+public/uploads/*
+!public/uploads/default.png
+!public/uploads/.gitkeep
