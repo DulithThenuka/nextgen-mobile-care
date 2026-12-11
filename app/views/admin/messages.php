@@ -1,19 +1,5 @@
 <?php require APPROOT . '/views/partials/admin_header.php'; ?>
 
-<style>
-.messages-card{overflow:hidden;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);box-shadow:0 16px 36px rgba(0,0,0,.22);}
-.messages-header{padding:22px 24px;border-bottom:1px solid rgba(255,255,255,.08);}
-.messages-header h2{margin-bottom:6px;}
-.messages-header p{color:#94a3b8;}
-.table-wrap{overflow-x:auto;}
-.messages-table{min-width:980px;width:100%;border-collapse:collapse;}
-.messages-table th,.messages-table td{padding:16px;border-bottom:1px solid rgba(255,255,255,.06);text-align:left;vertical-align:top;}
-.messages-table th{color:#dbe7f5;background:rgba(255,255,255,.04);font-size:14px;}
-.messages-table td{color:#d4deec;}
-.message-text{max-width:360px;white-space:normal;line-height:1.7;color:#b8c7da;}
-.empty-row{text-align:center;color:#94a3b8;padding:28px;}
-</style>
-
 <div class="messages-card">
     <div class="messages-header">
         <h2>Customer Messages</h2>
